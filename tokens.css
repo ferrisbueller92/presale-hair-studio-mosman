@@ -1,0 +1,46 @@
+/* HAIR STUDIO MOSMAN — design tokens. Calm, modern salon.
+   Palette: muted dusty blue accent + warm sand/cream ground + charcoal depth.
+   Distinct from: Ipoh (charcoal/brass), Swimaster (aqua), Ellie's (sage), PT (rose). */
+:root{
+  /* palette — dusty blue + warm sand */
+  --slate:       #6B7FA3;   /* muted dusty blue — signature accent */
+  --slate-deep:  #4E6484;   /* deeper blue for hover */
+  --slate-pale:  #E8EDF5;   /* pale blue tint */
+  --sand:        #F4EFE8;   /* warm sand — main light bg */
+  --sand-2:      #ECE6DC;   /* slightly deeper sand */
+  --paper:       #FAFAF8;   /* near-white with warmth */
+  --charcoal:    #1C1A18;   /* near-black for dark sections */
+  --charcoal-2:  #252220;   /* dark alt */
+  --charcoal-3:  #302D2B;   /* card on dark */
+  --cream:       #EDE7DC;   /* warm text on dark */
+  --cream-soft:  #8A8074;   /* muted text on dark */
+  --ink:         #1C1A18;   /* body text on light */
+  --ink-soft:    #6A6058;   /* muted body text */
+  --line:        rgba(255,255,255,.08);
+  --line-light:  rgba(28,26,24,.09);
+
+  /* type — elegant serif display + clean sans body */
+  --f-display: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
+  --f-body:    "Inter", "Helvetica Neue", Arial, sans-serif;
+  --t-hero:  clamp(4rem, 10vw, 8rem);
+  --t-h2:    clamp(2.2rem, 5vw, 4rem);
+  --t-h3:    clamp(1.2rem, 1.8vw, 1.55rem);
+  --t-body:  1.03rem;
+  --t-kicker:.68rem;
+
+  /* spacing */
+  --s-2:.5rem; --s-3:.85rem; --s-4:1.4rem; --s-5:2.2rem; --s-6:3.4rem; --s-7:clamp(4rem,9vw,7.5rem);
+  --maxw:1180px;
+
+  /* radii — softer than barbershop */
+  --r-sm:6px; --r-md:12px; --r-lg:20px; --r-pill:999px;
+
+  /* shadows — soft, airy */
+  --shadow-soft: 0 22px 60px -28px rgba(0,0,0,.22);
+  --shadow-card: 0 8px 28px -14px rgba(0,0,0,.16);
+
+  /* motion */
+  --dur:.5s;
+  --ease: cubic-bezier(.22,1,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+}
